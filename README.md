@@ -1,15 +1,11 @@
-
 ## DATE:01/12/26
-
 ## AIM:
 To create a 3D model from given orthographic projection.
-
 ## REQUIREMENTS:
 1. Autodesk fusion 360
 2. Windows 10
 3. 16 GB of RAM (integrated graphics recommend 1 GB or more)
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
-
 ## PROCEDURE:
 ## Open new file  
 ## ➢ select sketch>select top view 
@@ -33,7 +29,6 @@ To create a 3D model from given orthographic projection.
 ## INPUT:
 
 ![image](https://user-images.githubusercontent.com/113594316/198551872-276f8b80-bea8-4d4a-b2e8-bfdcd1e9d3cc.png)
-
 ## OUTPUT:
 <img width="867" height="746" alt="Screenshot 2026-12-03 221823" src="https://github.com/user-attachments/assets/edeab78e-8441-4a05-954a-56bffb0aa698" />
 <img width="1022" height="751" alt="Screenshot 2026-12-01 124947" src="https://github.com/user-attachments/assets/4fa4f48b-4a94-421e-9562-9036407cd99e" />
